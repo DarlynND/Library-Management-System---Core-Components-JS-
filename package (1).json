@@ -1,0 +1,26 @@
+{
+  "name": "library-management-system",
+  "version": "1.0.0",
+  "description": "A modular library management system demonstrating design patterns in JavaScript",
+  "type": "module",
+  "main": "example.js",
+  "scripts": {
+    "start": "node example.js",
+    "test": "echo \"No tests configured yet\" && exit 0"
+  },
+  "keywords": [
+    "library",
+    "management",
+    "design-patterns",
+    "es-modules",
+    "factory",
+    "observer",
+    "strategy",
+    "repository"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
